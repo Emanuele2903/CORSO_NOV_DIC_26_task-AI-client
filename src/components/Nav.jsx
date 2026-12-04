@@ -26,6 +26,7 @@ export default function Nav() {
             <Link to="/tasks/ai">+ Da testo</Link>
             <Link to="/chat">Assistente</Link>
             <Link to="/agente">Agente</Link>
+            <Link to="/dispense">Dispense</Link>
             <span className="user">{user?.name}</span>
             <button onClick={handleLogout} className="link-btn">Esci</button>
           </>
