@@ -8,6 +8,7 @@ import TaskForm from './pages/TaskForm.jsx'
 import AiCreate from './pages/AiCreate.jsx'
 import Chat from './pages/Chat.jsx'
 import AgentChat from './pages/AgentChat.jsx'
+import AskDispense from './pages/AskDispense.jsx'
 
 export default function App() {
   return (
@@ -54,6 +55,14 @@ export default function App() {
             element={
               <ProtectedRoute>
                 <AgentChat />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/dispense"
+            element={
+              <ProtectedRoute>
+                <AskDispense />
               </ProtectedRoute>
             }
           />
